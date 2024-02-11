@@ -1,4 +1,4 @@
-# Next.JS
+# Next.js
 [Next.js dokumentasjon](https://nextjs.org/docs)
 
 ## App Router
