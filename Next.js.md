@@ -11,6 +11,7 @@ For at filen skal bli til en rute må den hete `page.tsx`, dersom den heter noe 
 | ------------- | ----------- |
 | page.tsx      | Definerer en route som kan nås via URL |
 | layout.tsx    | Definerer en felles stil som blir brukt rundt alle `page.tsx` filer i samme mappe og nedover |
+| route.ts      | Definerer et endepunkt serverside som kan kalles med fetch-API eller tilsvarende |
 | loading.tsx   | En komponent som vises mens en annen komponent lastes inn, ofte på grunn av async operasjoner |
 | not-found.tsx | Vises dersom URL-en brukeren går til ikke eksisterer |
 
